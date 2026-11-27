@@ -6,6 +6,7 @@
 ## Source Modules (`src/`)
 - `src/cli.rs`
 - `src/combinatorics_opt.rs`
+- `src/digest.rs`
 - `src/formal_verification.rs`
 - `src/geometric_proofs.rs`
 - `src/geometry_topology.rs`
